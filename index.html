@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stanmeg PR | Strategic Communications Agency</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05369.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            accent: '#C84B31',
+            gray: {
+              100: '#FFF9F5',
+              200: '#F7F5F0',
+              300: '#E8E6E3',
+              400: '#D0CBC4',
+              500: '#6B6B6B',
+              600: '#555555',
+              700: '#353535',
+              800: '#1A1A1A',
+              900: '#141414',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: var(--bg) !important;
+      color: var(--fg) !important;
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif !important;
+    }
+    .text-accent {
+      color: #C84B31 !important;
+    }
+    .bg-accent {
+      background-color: #C84B31 !important;
+    }
+    .text-gray-100 { color: #FFF9F5 !important; }
+    .text-gray-200 { color: #F7F5F0 !important; }
+    .text-gray-300 { color: #E8E6E3 !important; }
+    .text-gray-400 { color: #D0CBC4 !important; }
+    .text-gray-500 { color: #6B6B6B !important; }
+    .text-gray-600 { color: #555555 !important; }
+    .text-gray-700 { color: #353535 !important; }
+    .text-gray-800 { color: #1A1A1A !important; }
+    .text-gray-900 { color: #141414 !important; }
+    .bg-gray-100 { background-color: #FFF9F5 !important; }
+    .bg-gray-200 { background-color: #F7F5F0 !important; }
+    .bg-gray-300 { background-color: #E8E6E3 !important; }
+    .bg-gray-400 { background-color: #D0CBC4 !important; }
+    .bg-gray-500 { background-color: #6B6B6B !important; }
+    .bg-gray-600 { background-color: #555555 !important; }
+    .bg-gray-700 { background-color: #353535 !important; }
+    .bg-gray-800 { background-color: #1A1A1A !important; }
+    .bg-gray-900 { background-color: #141414 !important; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stanmeg PR",
+    "description": "Strategic communications and PR agency",
+    "url": "https://stanmeg-pr.com",
+    "logo": "https://stanmeg-pr.com/logo.png"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-gray-800/30">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="bg-gray-900 w-8 h-8 rounded flex items-center justify-center">
+          <span class="font-serif text-white text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-accent text-xl font-bold">Stanmeg</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="case-studies.html" class="nav-link">Case Studies</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="contact.html" class="bg-accent text-white px-4 py-2 rounded-full font-semibold hover:bg-accent-hover transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-gray-900/95 px-6 py-8 flex flex-col gap-6">
+    <a href="#" class="text-2xl font-serif text-accent" onclick="closeMenu()">X</a>
+    <a href="#about" class="hover:text-white transition-colors">About</a>
+    <a href="#services" class="hover:text-white transition-colors">Services</a>
+    <a href="#case-studies" class="hover:text-white transition-colors">Case Studies</a>
+    <a href="#press-room" class="hover:text-white transition-colors">Press Room</a>
+    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="min-h-screen bg-gray-900 py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h1 class="text-5xl font-serif text-accent mb-6 animate__animated animate__fadeInDown">Strategic Communications<br><span class="text-6xl font-bold">that Drive Results</span></h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8 animate__animated animate__fadeInUp">We amplify brand narratives and protect reputations for industry leaders. From crisis management to executive thought leadership, we turn insight into impact.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+        <a href="#services" class="inline-block bg-accent text-white px-8 py-3 rounded-full font-semibold hover:bg-red-600 transition-colors">Our Services</a>
+        <a href="#contact" class="inline-block border-2 border-accent text-accent px-8 py-3 rounded-full font-semibold hover:bg-accent hover:text-white transition-colors">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+  <!-- PARENT COMPANY ENDORSEMENT BADGE -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 gap-6 items-center">
+      <div>
+        <h2 class="text-3xl font-serif text-accent mb-4">Proudly Endorsed By</h2>
+        <p class="text-gray-300">A strategic communications partner of the world's leading conglomerate, leveraging global reach for local impact.</p>
+      </div>
+      <div class="self-center">
+        <img src="https://via.placeholder.com/300x150/1a1a1a/ffffff?text=Parent+Company+Badge" alt="Parent Company Endorsement" class="border-2 border-gray-700 rounded-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA/PRESS LOGO TICKER -->
+  <section class="py-12 px-6 bg-gray-950 overflow-hidden">
+    <div class="container mx-auto">
+      <p class="text-center text-gray-400 text-sm mb-6">In the Press</p>
+      <div class="ticker animate__animated animate__slideInLeft">
+        <div class="ticker__inner flex gap-8">
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Forbes" alt="Forbes"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Harvard" alt="Harvard"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Bloomberg" alt="Bloomberg"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=BBC" alt="BBC"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=NYT" alt="NYT"></div>
+        </div>
+        <div class="ticker__inner flex gap-8" style="animation-direction: reverse;">
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Forbes" alt="Forbes"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Harvard" alt="Harvard"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=Bloomberg" alt="Bloomberg"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=BBC" alt="BBC"></div>
+          <div class="ticker__item"><img src="https://via.placeholder.com/80x40/1a1a1a/ffffff?text=NYT" alt="NYT"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE SERVICES SNAPSHOT -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-2 gap-6">
+        <!-- Service cards -->
+        <div class="bg-gray-800 rounded-2xl p-8 hover:shadow-xl transition-shadow animate__animated animate__fadeInUp">
+          <h3 class="text-2xl font-serif text-accent mb-3">Media Relations & Press Outreach</h3>
+          <p class="text-gray-300">Strategic journalist targeting and compelling press release distribution.</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-8 hover:shadow-xl transition-shadow animate__animated animate__fadeInUp service-card-delay-2">
+          <h3 class="text-2xl font-serif text-accent mb-3">Crisis Management</h3>
+          <p class="text-gray-300">Rapid response and reputation protection for high-stakes situations.</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-8 hover:shadow-xl transition-shadow animate__animated animate__fadeInUp service-card-delay-3">
+          <h3 class="text-2xl font-serif text-accent mb-3">Brand Positioning</h3>
+          <p class="text-gray-300">Executive thought leadership and strategic narrative development.</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-8 hover:shadow-xl transition-shadow animate__animated animate__fadeInUp service-card-delay-4">
+          <h3 class="text-2xl font-serif text-accent mb-3">Influencer Relations</h3>
+          <p class="text-gray-300">Talent and creator partnerships that amplify brand reach.</p>
+        </div>
+      </div>
+    </div>
+  <!-- FEATURED CASE STUDIES -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-gray-800 rounded-2xl p-6 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-serif text-accent mb-3">Tech Startup Launch</h3>
+          <p class="text-gray-300">Secured 20+ media placements in 30 days, driving 150% user growth.</p>
+        </article>
+        <article class="bg-gray-800 rounded-2xl p-6 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-serif text-accent mb-3">Crisis Recovery</h3>
+          <p class="text-gray-300">Turned a PR crisis into a brand repositioning success within 6 weeks.</p>
+        </article>
+        <article class="bg-gray-800 rounded-2xl p-6 hover:shadow-xl transition-shadow">
+          <h3 class="text-xl font-serif text-accent mb-3">Executive Thought Leadership</h3>
+          <p class="text-gray-300">Placed 5 op-eds in top-tier business publications, establishing C-suite authority.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT TESTIMONIALS -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-8">
+          <blockquote class="text-lg font-serif text-accent mb-4">"Stanmeg transformed our narrative and secured our biggest media win yet."</blockquote>
+          <cite class="text-gray-300">— TechCEO, Series B Startup</cite>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-8">
+          <blockquote class="text-lg font-serif text-accent mb-4">"Our crisis was handled with precision and professionalism beyond compare."</blockquote>
+          <cite class="text-gray-300">— Fortune 500 CRO</cite>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-8">
+          <blockquote class="text-lg font-serif text-accent mb-4">"Thought leadership placement doubled our inbound inquiries."</blockquote>
+          <cite class="text-gray-300">— Founder, HealthTech</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA BANNER -->
+  <section class="py-24 px-6 bg-accent text-white text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl font-serif mb-6">Ready to Amplify Your Story?</h2>
+      <p class="text-gray-200 mb-8 max-w-2xl mx-auto">Let's discuss how we can elevate your brand's presence and protect your reputation.</p>
+      <a href="#contact" class="inline-block bg-white text-accent px-8 py-3 rounded-full font-semibold hover:bg-gray-200 transition-colors">Start Your Journey</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16 px-6 bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 gap-8">
+      <div>
+        <div class="bg-white w-8 h-8 rounded flex items-center justify-center mb-4">
+          <span class="font-serif text-gray-900 text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-white text-xl font-bold">Stanmeg</span>
+        <p class="text-gray-300 text-sm mt-2">A Stanmeg Communications company. Publishers of Oriental News Nigeria.</p>
+        <p class="text-gray-500 text-xs mt-1">Paid content is always labelled.</p>
+      </div>
+      <div>
+        <h4 class="font-serif text-accent mb-4">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="#about" class="hover:text-accent transition-colors">About</a></li>
+          <li><a href="#services" class="hover:text-accent transition-colors">Services</a></li>
+          <li><a href="#case-studies" class="hover:text-accent transition-colors">Case Studies</a></li>
+          <li><a href="#contact" class="hover:text-accent transition-colors">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 pt-8 border-t border-gray-800 text-center">
+      <p class="text-gray-400">2024 Stanmeg PR. All rights reserved.</p>
+    </div>
+  </footer>
+  </section>

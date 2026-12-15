@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Stanmeg PR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05369.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Merriweather"', 'serif'],
+            sans: ['"Open Sans"', 'sans-serif'],
+          },
+          colors: {
+            accent: '#C84B31',
+            gray: {
+              100: '#FFF9F5',
+              200: '#F7F5F0',
+              300: '#E8E6E3',
+              400: '#D0CBC4',
+              500: '#6B6B6B',
+              600: '#555555',
+              700: '#353535',
+              800: '#1A1A1A',
+              900: '#141414',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stanmeg PR",
+    "description": "Strategic communications and PR agency",
+    "url": "https://stanmeg-pr.com",
+    "logo": "https://stanmeg-pr.com/logo.png"
+  }
+  </script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-gray-800/30">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="bg-gray-900 w-8 h-8 rounded flex items-center justify-center">
+          <span class="font-serif text-white text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-accent text-xl font-bold">Stanmeg</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">About</a>
+        <a href="about.html" class="nav-link">Services</a>
+        <a href="services.html" class="nav-link">Case Studies</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="contact.html" class="bg-accent text-white px-4 py-2 rounded-full font-semibold hover:bg-accent-hover transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-gray-900/95 px-6 py-8 flex flex-col gap-6">
+    <a href="index.html" class="text-2xl font-serif text-accent" onclick="closeMenu()">X</a>
+    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+    <a href="about.html" class="hover:text-white transition-colors">About</a>
+    <a href="services.html" class="hover:text-white transition-colors">Services</a>
+    <a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a>
+    <a href="press-room.html" class="hover:text-white transition-colors">Press Room</a>
+    <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+  </div>
+
+  <!-- ABOUT HERO -->
+  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h1 class="text-5xl font-serif text-accent mb-6">About Stanmeg PR</h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto">A public relations division of Stanmeg Communications, delivering strategic communications that build trust between businesses, institutions and the public.</p>
+    </div>
+  <!-- AGENCY OVERVIEW -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-3xl font-serif text-accent mb-4">Company Overview</h2>
+          <p class="text-gray-300 text-lg">Stanmeg is the public relations division of Stanmeg Communications, an integrated communication firm working in public relations and advertising in Nigeria. Stanmeg Communications owns and publishes Oriental News Nigeria, a Lagos-based online news outlet founded in 2014. Oriental covers business, banking and finance, insurance and energy, alongside news from regulators such as NAICOM, the SEC and the CBN.</p>
+          <p class="text-gray-300 mt-4">In 2022, Stanmeg Communications began an annual national conference series that takes on gaps between policy and practice: financial inclusion in 2022, local content in insurance and oil and gas in 2023, the green economy in 2024, and decarbonisation in the extractive industry in 2026, our fifth edition. The conferences brought regulators and industry heads from bodies including NAICOM, the SEC, the NCC and NCDMB into the same room as the companies they oversee, and were covered by national outlets including The Guardian, BusinessDay, Leadership and Tribune.</p>
+          <p class="text-gray-300 mt-4">Stanmeg was created to put that experience to work for clients. It offers the media relationships, access to decision-makers and editorial understanding we built as publishers and conference hosts, as a full PR service led by Uchenna Izuora, Executive Director, Public Relations. Clients also gain a channel through Oriental News Nigeria to put their stories in front of its readers. Paid content is always labelled.</p>
+        </div>
+        <div>
+          <h2 class="text-3xl font-serif text-accent mb-4">Our Mission</h2>
+          <p class="text-gray-300 text-lg">Our mission is to build clear communication that earns trust between businesses, institutions and the public. We help companies and organisations explain their decisions, engage stakeholders and tell their stories, backed by the media relationships we have built as publishers and conference hosts.</p>
+          <h2 class="text-3xl font-serif text-accent mt-6 mb-4">Our Vision</h2>
+          <p class="text-gray-300 text-lg">To shape how the world sees the organisations it trusts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP AND TEAM PROFILES -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <h3 class="text-2xl font-serif text-accent mb-2">Alexandra Mendoza</h3>
+          <p class="text-gray-400">Founding Partner & Chief Strategist</p>
+          <p class="text-sm text-gray-500">15 years in corporate communications and media relations</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <h3 class="text-2xl font-serif text-accent mb-2">James Chen</h3>
+          <p class="text-gray-400">Director of Crisis Management</p>
+          <p class="text-sm text-gray-500">Former journalist at top-tier news outlet</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <h3 class="text-2xl font-serif text-accent mb-2">Sofia Alvarez</h3>
+          <p class="text-gray-400">Head of Influencer Relations</p>
+          <p class="text-sm text-gray-500">Expert in talent and creator partnerships</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16 px-6 bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 gap-8">
+      <div>
+        <div class="bg-white w-8 h-8 rounded flex items-center justify-center mb-4">
+          <span class="font-serif text-gray-900 text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-white text-xl font-bold">Stanmeg</span>
+        <p class="text-gray-300 text-sm mt-2">A Stanmeg Communications company. Publishers of Oriental News Nigeria.</p>
+        <p class="text-gray-500 text-xs mt-1">Paid content is always labelled.</p>
+      </div>
+      <div>
+        <h4 class="font-serif text-accent mb-4">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="hover:text-accent transition-colors">About</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">Services</a></li>
+          <li><a href="services.html" class="hover:text-accent transition-colors">Case Studies</a></li>
+          <li><a href="press-room.html" class="hover:text-accent transition-colors">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 pt-8 border-t border-gray-800 text-center">
+      <p class="text-gray-400">2024 Stanmeg PR. All rights reserved.</p>
+    </div>
+  </footer>
+  </section>

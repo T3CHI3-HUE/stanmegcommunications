@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Stanmeg PR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05369.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Merriweather"', 'serif'],
+            sans: ['"Open Sans"', 'sans-serif'],
+          },
+          colors: {
+            accent: '#C84B31',
+            gray: {
+              100: '#FFF9F5',
+              200: '#F7F5F0',
+              300: '#E8E6E3',
+              400: '#D0CBC4',
+              500: '#6B6B6B',
+              600: '#555555',
+              700: '#353535',
+              800: '#1A1A1A',
+              900: '#141414',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stanmeg PR",
+    "description": "Strategic communications and PR agency",
+    "url": "https://stanmeg-pr.com",
+    "logo": "https://stanmeg-pr.com/logo.png"
+  }
+  </script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-gray-800/30">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="bg-gray-900 w-8 h-8 rounded flex items-center justify-center">
+          <span class="font-serif text-white text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-accent text-xl font-bold">Stanmeg</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">About</a>
+        <a href="about.html" class="nav-link">Services</a>
+        <a href="case-studies.html" class="nav-link">Case Studies</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="contact.html" class="bg-accent text-white px-4 py-2 rounded-full font-semibold hover:bg-accent-hover transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-gray-900/95 px-6 py-8 flex flex-col gap-6">
+    <a href="index.html" class="text-2xl font-serif text-accent" onclick="closeMenu()">X</a>
+    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+    <a href="about.html" class="hover:text-white transition-colors">About</a>
+    <a href="services.html" class="hover:text-white transition-colors">Services</a>
+    <a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a>
+    <a href="press-room.html" class="hover:text-white transition-colors">Press Room</a>
+    <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+  </div>
+
+  <!-- CONTACT HERO -->
+  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h1 class="text-5xl font-serif text-accent mb-6">Get in Touch</h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto">We're here to help amplify your story. Please fill out the form below or contact us directly.</p>
+    </div>
+  </section>
+  <!-- SEGMENTED INQUIRY FORMS -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <h3 class="text-2xl font-serif text-accent mb-4">New Business Inquiry</h3>
+          <form class="space-y-4">
+            <div>
+              <label class="block text-gray-300 mb-2">Company Name</label>
+              <input type="text" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" required>
+            </div>
+            <div>
+              <label class="block text-gray-300 mb-2">Primary Focus</label>
+              <select class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent">
+                <option>Media Relations</option>
+                <option>Crisis Management</option>
+                <option>Brand Positioning</option>
+                <option>Influencer Relations</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-gray-300 mb-2">Budget Range</label>
+              <input type="text" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" placeholder="e.g., $50k-$100k">
+            </div>
+            <button type="submit" class="w-full bg-accent text-white py-3 rounded-full font-semibold hover:bg-red-600 transition-colors">Submit Inquiry</button>
+          </form>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <h3 class="text-2xl font-serif text-accent mb-4">Client Onboarding</h3>
+          <form class="space-y-4">
+            <div>
+              <label class="block text-gray-300 mb-2">Full Name</label>
+              <input type="text" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" required>
+            </div>
+            <div>
+              <label class="block text-gray-300 mb-2">Email</label>
+              <input type="email" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" required>
+            </div>
+            <div>
+              <label class="block text-gray-300 mb-2">Phone</label>
+              <input type="tel" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" placeholder="+1 (555) 123-4567">
+            </div>
+            <div>
+              <label class="block text-gray-300 mb-2">Company URL</label>
+              <input type="url" class="w-full bg-gray-800 border border-gray-700 rounded px-3 py-2 text-white focus:outline-none focus:border-accent" required>
+            </div>
+            <button type="submit" class="w-full bg-accent text-white py-3 rounded-full font-semibold hover:bg-red-600 transition-colors">Start Conversation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  <!-- LEAD QUALIFIER FIELDS -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <div class="text-4xl font-bold text-accent mb-2">200+</div>
+          <p class="text-gray-300">Active Clients</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <div class="text-4xl font-bold text-accent mb-2">15</div>
+          <p class="text-gray-300">Industries Covered</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 text-center">
+          <div class="text-4xl font-bold text-accent mb-2">4.9</div>
+          <p class="text-gray-300">Client Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- OFFICE LOCATION AND CONTACT -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-3xl font-serif text-accent mb-4">Office Location</h3>
+          <p class="text-gray-300">123 Communication Avenue</p>
+          <p class="text-gray-300">Suite 500, San Francisco, CA 94105</p>
+          <p class="text-gray-300 mt-4">Hours: Mon-Fri 9:00 AM - 6:00 PM PST</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-serif text-accent mb-4">Direct Contact</h3>
+          <p class="text-gray-300 mb-2">general@stanmeg-pr.com</p>
+          <p class="text-gray-300 mb-2">press@stanmeg-pr.com</p>
+          <p class="text-gray-300 mb-2">+1 (415) 555-0123</p>
+          <div class="mt-6">
+            <a href="#" class="mr-3 text-gray-400 hover:text-accent transition-social"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="mr-3 text-gray-400 hover:text-accent transition-social"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-gray-400 hover:text-accent transition-social"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer class="py-16 px-6 bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 gap-8">
+      <div>
+        <div class="bg-white w-8 h-8 rounded flex items-center justify-center mb-4">
+          <span class="font-serif text-gray-900 text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-white text-xl font-bold">Stanmeg</span>
+        <p class="text-gray-300 text-sm mt-2">A Stanmeg Communications company. Publishers of Oriental News Nigeria.</p>
+        <p class="text-gray-500 text-xs mt-1">Paid content is always labelled.</p>
+      </div>
+      <div>
+        <h4 class="font-serif text-accent mb-4">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="hover:text-accent transition-colors">About</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">Services</a></li>
+          <li><a href="case-studies.html" class="hover:text-accent transition-colors">Case Studies</a></li>
+          <li><a href="contact.html" class="hover:text-accent transition-colors">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 pt-8 border-t border-gray-800 text-center">
+      <p class="text-gray-400">2024 Stanmeg PR. All rights reserved.</p>
+    </div>
+  </footer>
+  </section>

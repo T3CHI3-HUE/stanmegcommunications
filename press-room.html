@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Press Room | Stanmeg PR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a076d05369.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Merriweather"', 'serif'],
+            sans: ['"Open Sans"', 'sans-serif'],
+          },
+          colors: {
+            accent: '#C84B31',
+            gray: {
+              100: '#FFF9F5',
+              200: '#F7F5F0',
+              300: '#E8E6E3',
+              400: '#D0CBC4',
+              500: '#6B6B6B',
+              600: '#555555',
+              700: '#353535',
+              800: '#1A1A1A',
+              900: '#141414',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stanmeg PR",
+    "description": "Strategic communications and PR agency",
+    "url": "https://stanmeg-pr.com",
+    "logo": "https://stanmeg-pr.com/logo.png"
+  }
+  </script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-gray-800/30">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <div class="bg-gray-900 w-8 h-8 rounded flex items-center justify-center">
+          <span class="font-serif text-white text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-accent text-xl font-bold">Stanmeg</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="nav-link">About</a>
+        <a href="about.html" class="nav-link">Services</a>
+        <a href="case-studies.html" class="nav-link">Case Studies</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="contact.html" class="bg-accent text-white px-4 py-2 rounded-full font-semibold hover:bg-accent-hover transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 right-0 bg-gray-900/95 px-6 py-8 flex flex-col gap-6">
+    <a href="index.html" class="text-2xl font-serif text-accent" onclick="closeMenu()">X</a>
+    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+    <a href="about.html" class="hover:text-white transition-colors">About</a>
+    <a href="services.html" class="hover:text-white transition-colors">Services</a>
+    <a href="case-studies.html" class="hover:text-white transition-colors">Case Studies</a>
+    <a href="press-room.html" class="hover:text-white transition-colors">Press Room</a>
+    <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+  </div>
+
+  <!-- PRESS ROOM HERO -->
+  <section class="min-h-screen bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 py-24 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h1 class="text-5xl font-serif text-accent mb-6">Press Room</h1>
+      <p class="text-lg text-gray-300 max-w-2xl mx-auto">Official announcements, media resources, and press contacts.</p>
+    </div>
+  <!-- FILTERABLE PRESS RELEASES -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <h3 class="text-2xl font-serif text-accent mb-3">Press Releases</h3>
+          <p class="text-gray-300">Filter by date or category:</p>
+          <ul class="mt-4 space-y-2">
+            <li class="cursor-pointer hover:text-accent transition-colors">Q4 2024 Campaigns</li>
+            <li class="cursor-pointer hover:text-accent transition-colors">Q3 2024 Launches</li>
+            <li class="cursor-pointer hover:text-accent transition-colors">Industry Reports</li>
+          </ul>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <h3 class="text-2xl font-serif text-accent mb-3">Recent Announcements</h3>
+          <ul class="mt-4 space-y-2">
+            <li class="text-gray-300">New partnership announcement - Dec 2024</li>
+            <li class="text-gray-300">Executive promotion - Nov 2024</li>
+            <li class="text-gray-300">Award recognition - Oct 2024</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENCY NEWS -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <p class="text-gray-400 text-sm">Dec 5, 2024</p>
+          <h4 class="text-accent mt-2">Stanmeg PR launches new crisis practice area</p>
+          <p class="text-gray-300 mt-2">Expanding our reputation protection services for regulated industries.</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <p class="text-gray-400 text-sm">Nov 20, 2024</p>
+          <h4 class="text-accent mt-2">Client wins Industry Award</h4>
+          <p class="text-gray-300 mt-2">Recognized for outstanding PR campaign in healthcare sector.</p>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6">
+          <p class="text-gray-400 text-sm">Oct 29, 2024</p>
+          <h4 class="text-accent mt-2">Thought leadership article published</h4>
+          <p class="text-gray-300 mt-2">Featured in Harvard Business Review on brand narrative.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOADABLE MEDIA KIT -->
+  <section class="py-16 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-3xl font-serif text-accent mb-6">Media Kit</h2>
+      <p class="text-gray-300 mb-8">Download our comprehensive media kit including brand assets, high-resolution imagery, and executive bios.</p>
+      <div class="grid grid-cols-2 gap-4">
+        <a href="#" class="inline-block bg-accent text-white px-6 py-3 rounded-full font-semibold hover:bg-red-600 transition-colors">Download PDF</a>
+        <a href="#" class="inline-block border-2 border-accent text-accent px-6 py-3 rounded-full font-semibold hover:bg-accent hover:text-white transition-colors">Request Kit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECT MEDIA CONTACT -->
+  <section class="py-16 px-6 bg-gray-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-3xl font-serif text-accent mb-4">Media Inquiries</h3>
+          <p class="text-gray-300">press@stanmeg-pr.com</p>
+          <p class="text-gray-300 mt-2">Available for immediate comment 24/7</p>
+          <p class="text-gray-300 mt-2">Response within 4 business hours</p>
+        </div>
+        <div>
+          <h3 class="text-3xl font-serif text-accent mb-4">Our Correspondents</h3>
+          <ul class="space-y-4">
+            <li><a href="#" class="hover:text-accent transition-colors">Alexandra Mendoza - Editor-in-Chief</a></li>
+            <li><a href="#" class="hover:text-accent transition-colors">James Chen - Senior Analyst</a></li>
+            <li><a href="#" class="hover:text-accent transition-colors">Sofia Alvarez - Influencer Lead</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-16 px-6 bg-gray-900 text-gray-300">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 gap-8">
+      <div>
+        <div class="bg-white w-8 h-8 rounded flex items-center justify-center mb-4">
+          <span class="font-serif text-gray-900 text-2xl">S.</span>
+        </div>
+        <span class="font-serif text-white text-xl font-bold">Stanmeg</span>
+        <p class="text-gray-300 text-sm mt-2">A Stanmeg Communications company. Publishers of Oriental News Nigeria.</p>
+        <p class="text-gray-500 text-xs mt-1">Paid content is always labelled.</p>
+      </div>
+      <div>
+        <h4 class="font-serif text-accent mb-4">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="hover:text-accent transition-colors">About</a></li>
+          <li><a href="about.html" class="hover:text-accent transition-colors">Services</a></li>
+          <li><a href="case-studies.html" class="hover:text-accent transition-colors">Case Studies</a></li>
+          <li><a href="contact.html" class="hover:text-accent transition-colors">Contact</a></li>
+          <li><a href="press-room.html" class="hover:text-accent transition-colors">Press Room</a></li>
+          <li><a href="contact.html" class="hover:text-accent transition-colors">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 pt-8 border-t border-gray-800 text-center">
+      <p class="text-gray-400">2024 Stanmeg PR. All rights reserved.</p>
+    </div>
+  </footer>
+  </section>
