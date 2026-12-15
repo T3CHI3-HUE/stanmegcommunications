@@ -43,6 +43,7 @@
     "logo": "https://stanmeg-pr.com/logo.png"
   }
   </script>
+  <script src="script.js"></script>
 </head>
 <body class="bg-gray-900 text-gray-200">
 
@@ -62,6 +63,11 @@
       </div>
       <div class="flex items-center gap-2">
         <a href="contact.html" class="bg-accent text-white px-4 py-2 rounded-full font-semibold hover:bg-accent-hover transition-colors">Contact</a>
+      </div>
+      <div class="hidden md:hidden" id="hamburgerBtn">
+        <button class="text-gray-200 focus:outline-none" onclick="openMenu()">
+          <i class="fas fa-bars fa-2x" id="burgerIcon"></i>
+        </button>
       </div>
     </div>
   </nav>
